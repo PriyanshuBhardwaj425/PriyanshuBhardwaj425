@@ -1,7 +1,7 @@
 # Priyanshu Bhardwaj 🚀
 
 [![Website](https://img.shields.io/badge/website-your-site-blue)](https://your-site.com)
-[![Email](https://img.shields.io/badge/email-priyanshu%40example.com-red)](mailto:priyanshu@example.com)
+[![Email](https://img.shields.io/badge/email-priyanshubharadwaj77@gmail.com-red)](mailto:priyanshubharadwaj77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/yourprofile)
 
 ## 👨‍💻 About
