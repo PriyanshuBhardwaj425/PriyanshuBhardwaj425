@@ -10,7 +10,7 @@ Software engineer experienced in building backend services and web apps. Passion
 ## 🛠️ Tech stack
 **Languages:** Java · TypeScript · Python  
 **Frameworks:** Spring Boot · Node.js · React  
-**Tools:** Docker · Git · PostgreSQL
+**Tools:** Github · Git · PostgreSQL
 
 ## 📈 GitHub Stats
 ![Priyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
