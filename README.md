@@ -24,5 +24,5 @@ Software engineer experienced in building backend services and web apps. Passion
 ---
 
 ## 📫 Contact
-- Email: priyanshu@example.com  
+- Email: priyanshubharadwaj77@gmail.com  
 - LinkedIn: https://linkedin.com/in/yourprofile
