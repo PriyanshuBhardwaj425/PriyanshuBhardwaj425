@@ -1,16 +1,28 @@
-## Hi there 👋
+# Priyanshu Bhardwaj 🚀
 
-<!--
-**PriyanshuBhardwaj425/PriyanshuBhardwaj425** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Website](https://img.shields.io/badge/website-your-site-blue)](https://your-site.com)
+[![Email](https://img.shields.io/badge/email-priyanshu%40example.com-red)](mailto:priyanshu@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/yourprofile)
 
-Here are some ideas to get you started:
+## 👨‍💻 About
+Software engineer experienced in building backend services and web apps. Passionate about clean code, testing, and scalable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+**Languages:** Java · TypeScript · Python  
+**Frameworks:** Spring Boot · Node.js · React  
+**Tools:** Docker · Git · PostgreSQL
+
+## 📈 GitHub Stats
+![Priyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+
+---
+
+## 📌 Featured Projects
+- **[Project-A](https://github.com/YOUR_USERNAME/Project-A)** — A short one-line description.
+- **[Project-B](https://github.com/YOUR_USERNAME/Project-B)** — Another description.
+
+---
+
+## 📫 Contact
+- Email: priyanshu@example.com  
+- LinkedIn: https://linkedin.com/in/yourprofile
