@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/yourprofile)
 
 ## 👨‍💻 About
-Software engineer experienced in building backend services and web apps. Passionate about clean code, testing, and scalable systems.
+Software engineers experienced in building backend services and web apps. Passionate about clean code, testing, and scalable systems.
 
 ## 🛠️ Tech stack
 **Languages:** Java · TypeScript · Python  
